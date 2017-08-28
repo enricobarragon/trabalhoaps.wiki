@@ -1,0 +1,73 @@
+### CdU002 – Ouvir música
+
+**Resumo:** Este caso de uso diz respeito à ação de ouvir músicas no sistema de streaming. Assume-se que a forma mais comum de se ouvir músicas é pesquisando-as no sistema, podendo também ser ouvidas por álbum.
+
+**Tipo:** Abstrato
+
+**Atores:** Usuário
+
+**Primário:** Usuário
+
+
+**Fluxo Principal de Eventos:**
+
+P1. O Sistema exibe a tela inicial
+
+P1. O Usuário solicita pesquisar uma música
+
+P2. O sistema apresenta a interface de pesquisa de músicas.
+
+P3. O Usuário pesquisa o título de uma música
+
+P4. O Sistema busca as músicas que possuem os caracteres pesquisados no título
+
+P5. O Sistema apresenta ao Usuário os títulos encontrados
+
+P6. O Usuário seleciona o título desejado
+
+P7. O Sistema executa o áudio desejado
+
+
+**Fluxos Alternativos:**
+A1. Ouvir músicas por álbum
+
+A1.1. Após P1, o Usuário seleciona a opção Ver Álbuns
+
+A1.2. O Sistema apresenta os álbuns que estão cadastrados no sistema.
+
+A1.3. O Usuário seleciona um álbum
+
+A1.2. O Sistema exibe a listagem de músicas do álbum
+
+A1.3. Retorna ao fluxo principal em P6
+
+
+A2. Ouvir o álbum inteiro
+
+A2.1. Após A1.2 o Usuário seleciona a opção ouvir álbum
+
+A2.2. O sistema, então, executa em sequência todas as músicas que estão cadastradas no álbum.
+
+A3. Buscar músicas por categoria
+
+A3.1 Após P1, o Usuário seleciona a opção buscar por categoria
+
+A3.2 O sistema apresenta todas as categorias (rock,pop, sertanejo, funk, religioso, etc.)
+
+A3.3 O Usuário seleciona as categorias que quer usar como filtro
+
+A3.4 O Sistema busca as músicas que se encaixam nas categorias selecionadas.
+
+A3.5 O sistema apresenta as músicas que se encaixam nas categorias selecionadas
+
+A3.6 Retorna ao fluxo principal em P6
+
+**Fluxos de Exceção:**
+
+E1. Nenhum título encontrado
+
+E1.1. Após P4 ou A3.4
+
+E1.2. O sistema avisa que não foi encontrado nenhuma música nos moldes da pesquisa [msg010]
+
+E1.3. Retorna ao fluxo principal em P2
