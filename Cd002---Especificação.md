@@ -11,7 +11,7 @@
 
 **Fluxo Principal de Eventos:**
 
-**P1. O Sistema exibe a tela inicial**
+**P1. O Sistema exibe a tela inicial**(t001)
 
 P1. O Usuário solicita pesquisar uma música
 
@@ -21,7 +21,7 @@ P3. O Usuário pesquisa o título de uma música
 
 P4. O Sistema busca as músicas que possuem os caracteres pesquisados no título
 
-P5. O Sistema apresenta ao Usuário os títulos encontrados
+P5. O Sistema apresenta ao Usuário os títulos encontrados (T002)
 
 P6. O Usuário seleciona o título desejado
 
@@ -33,11 +33,11 @@ P7. O Sistema executa o áudio desejado
 
 A1.1. Após P1, o Usuário seleciona a opção Ver Álbuns
 
-A1.2. O Sistema apresenta os álbuns que estão cadastrados no sistema.
+A1.2. O Sistema apresenta os álbuns que estão cadastrados no sistema. (T003)
 
 A1.3. O Usuário seleciona um álbum
 
-A1.2. O Sistema exibe a listagem de músicas do álbum
+A1.2. O Sistema exibe a listagem de músicas do álbum (T004)
 
 A1.3. Retorna ao fluxo principal em P6
 
