@@ -11,7 +11,7 @@
 
 **Fluxo Principal de Eventos:**
 
-P1. O Sistema exibe a tela inicial
+**P1. O Sistema exibe a tela inicial**
 
 P1. O Usuário solicita pesquisar uma música
 
@@ -29,7 +29,7 @@ P7. O Sistema executa o áudio desejado
 
 
 **Fluxos Alternativos:**
-A1. Ouvir músicas por álbum
+**A1. Ouvir músicas por álbum**
 
 A1.1. Após P1, o Usuário seleciona a opção Ver Álbuns
 
@@ -42,13 +42,14 @@ A1.2. O Sistema exibe a listagem de músicas do álbum
 A1.3. Retorna ao fluxo principal em P6
 
 
-A2. Ouvir o álbum inteiro
+**A2. Ouvir o álbum inteiro**
 
 A2.1. Após A1.2 o Usuário seleciona a opção ouvir álbum
 
 A2.2. O sistema, então, executa em sequência todas as músicas que estão cadastradas no álbum.
 
-A3. Buscar músicas por categoria
+
+**A3. Buscar músicas por categoria**
 
 A3.1 Após P1, o Usuário seleciona a opção buscar por categoria
 
@@ -64,7 +65,7 @@ A3.6 Retorna ao fluxo principal em P6
 
 **Fluxos de Exceção:**
 
-E1. Nenhum título encontrado
+**E1. Nenhum título encontrado**
 
 E1.1. Após P4 ou A3.4
 
