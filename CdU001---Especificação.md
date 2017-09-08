@@ -1,10 +1,10 @@
 # CdU001 - Gerenciar Áudios
 
-### Resumo: Esse caso de uso define um conjunto de ações que o artista pode fazer para manter seus áudios (músicas ou podcasts) no sistema, aqui estão definidas ações como cadastrar o áudio com suas informações, coloca-lo em determinado álbum ou série, dar sua categoria e excluí-lo. É uma espécie de caso de uso CRUD.
+**Resumo:** Esse caso de uso define um conjunto de ações que o artista pode fazer para manter seus áudios (músicas ou podcasts) no sistema, aqui estão definidas ações como cadastrar o áudio com suas informações, coloca-lo em determinado álbum ou série, dar sua categoria e excluí-lo. É uma espécie de caso de uso CRUD.
  
-### Tipo: Concreto
+**Tipo:** Concreto
 
-### Atores: Primário: Artista
+**Atores:** Primário: Artista
 
 ## **Fluxo Principal de Eventos:**
 P1. O sistema oferece uma tela para inserção de áudio.
@@ -38,7 +38,7 @@ P14. O áudio é disponibilizado no sistema para ser ouvido por qualquer usuári
 P15. O caso de uso encerra.
 
 ## Fluxos Alternativos:
-# A1 Podcasts.
+### A1 Podcasts.
 Pré-condição: Em P9 o áudio trata-se de um podcast, portanto não precisa de uma declaração de direitos autorais.
 
 A1.1. Em P4, o artista seleciona que o áudio é um Podcast.
@@ -60,14 +60,14 @@ A1.8. O áudio é disponibilizado no sistema para ser ouvido por qualquer usuár
 A1.9. O caso de uso encerra.
 
 ## Fluxos de Exceção:
-# E1. Categorias demais.
+### E1. Categorias demais.
 E1.1. Em P6 o artista seleciona mais de cinco categorias para seu áudio.
 
 E1.2. O sistema exibe uma mensagem de erro. (MSG007)
 
 E1.3. P5 é executado novamente.
 
-# E2. Documento com problemas.
+### E2. Documento com problemas.
 
 E2.1. Em P13 o sistema analisa o documento submetido em P12 e encontra erros.
 
