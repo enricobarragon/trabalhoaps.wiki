@@ -3,19 +3,19 @@
 ## 1. Regras de Negócio
 
 ### RNG001
-Podcasts não necessitam de Documento de Direitos Autorais e de Uso, já músicas necessitam.
+Podcasts não necessitam de Documento de Direitos Autorais e de Uso, já músicas necessitam. Além do mais, anúncios são exibidos de formas diferentes dependendo dessa classificação. (Ver RNG006)
 
 ### RNG002
 O artista poderá selecionar de 1 (uma) a 5 (cinco) categorias para cada áudio. Isso pode ser editado depois.
 
 ### RNG003
-O preenchimento desses campos é opcional e pode haver edições posteriormente.
+O preenchimento dos campos <Ano de lançamento>, <Compositores>, <Instrumentos utilizados>, <Artistas Participantes> é opcional e pode haver edições posteriormente.
 
 ### RNG004
 O artista também pode indicar que o áudio não é de nenhum álbum ou série. Isso pode ser editado posteriormente.
 
 ### RNG005
-O Documento de Direitos Autorais e de Uso deve estar de acordo com as normas do país do artista, informado em seu perfil de artista.
+O Documento de Direitos Autorais e de Uso deve estar de acordo com as leis de Direitos Autorais do país do artista, informado em seu perfil de artista. No Brasil, por exemplo, essa lei é a LEI Nº 9.610, DE 19 DE FEVEREIRO DE 1998.
 
 ### RNG006
 Os anúncios são executados após a reprodução de dez músicas ou de dois episódios de podcasts. Caso o usuário escute músicas e podcasts de forma alternada o sistema ira executar um anúncio após 60 minutos ou imediatamente após a execução do áudio que estava executando quando essa cota de tempo foi cumprida.
