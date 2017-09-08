@@ -1,17 +1,17 @@
-### CdU002 – Ouvir música
+# CdU002 – Ouvir música
 
 **Resumo:** Este caso de uso diz respeito à ação de ouvir músicas no sistema de streaming. Assume-se que a forma mais comum de se ouvir músicas é pesquisando-as no sistema, podendo também ser ouvidas por álbum.
 
-**Tipo:** Abstrato
+**Tipo:** Concreto
 
-**Atores:** Usuário
-
-**Primário:** Usuário
+**Atores:** Primário: Usuário
 
 
-**Fluxo Principal de Eventos:**
 
-**P1. O Sistema exibe a tela inicial**(t001)
+
+## **Fluxo Principal de Eventos:**
+
+### **P1. O Sistema exibe a tela inicial**(t001)
 
 P1. O Usuário solicita pesquisar uma música
 
@@ -28,8 +28,8 @@ P6. O Usuário seleciona o título desejado
 P7. O Sistema executa o áudio desejado
 
 
-**Fluxos Alternativos:**
-**A1. Ouvir músicas por álbum**
+## **Fluxos Alternativos:**
+### A1. Ouvir músicas por álbum
 
 A1.1. Após P1, o Usuário seleciona a opção Ver Álbuns
 
@@ -42,18 +42,18 @@ A1.2. O Sistema exibe a listagem de músicas do álbum (T004)
 A1.3. Retorna ao fluxo principal em P6
 
 
-**A2. Ouvir o álbum inteiro**
+### **A2. Ouvir o álbum inteiro**
 
 A2.1. Após A1.2 o Usuário seleciona a opção ouvir álbum
 
 A2.2. O sistema, então, executa em sequência todas as músicas que estão cadastradas no álbum.
 
 
-**A3. Buscar músicas por categoria**
+### **A3. Buscar músicas por categoria**
 
 A3.1 Após P1, o Usuário seleciona a opção buscar por categoria
 
-A3.2 O sistema apresenta todas as categorias (rock,pop, sertanejo, funk, religioso, etc.)
+A3.2 O sistema apresenta todas as categorias ([RNG007](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng007))
 
 A3.3 O Usuário seleciona as categorias que quer usar como filtro
 
@@ -63,12 +63,12 @@ A3.5 O sistema apresenta as músicas que se encaixam nas categorias selecionadas
 
 A3.6 Retorna ao fluxo principal em P6
 
-**Fluxos de Exceção:**
+## **Fluxos de Exceção:**
 
-**E1. Nenhum título encontrado**
+### **E1. Nenhum título encontrado**
 
-E1.1. Após P4 ou A3.4
+E1.1. Em P4 ou A3.4 o sistema não encontra nenhuma música nos moldes da pesquisa.
 
-E1.2. O sistema avisa que não foi encontrado nenhuma música nos moldes da pesquisa [msg010]
+E1.2. O sistema avisa que não foi encontrado nenhuma música nos moldes da pesquisa [[MSG009](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg009)]
 
 E1.3. Retorna ao fluxo principal em P2
