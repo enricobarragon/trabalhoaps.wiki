@@ -35,7 +35,10 @@ P13. O sistema analisa o documento e valida o áudio para reprodução. ([MSG006
 
 P14. O áudio é disponibilizado no sistema para ser ouvido por qualquer usuário.
 
-P15. O caso de uso encerra.
+P15. Os usuários seguidores desse artista vão receber uma notificação de que uma nova música foi adicionada. Aqui há a inclusão para o caso de uso <Notificar envolvidos>.
+
+P16. O caso de uso encerra.
+
 
 ## Fluxos Alternativos:
 ### A1 Podcasts.
@@ -57,7 +60,10 @@ A1.7. O artista escolhe um álbum ou decide que o podcast não está em nenhuma 
 
 A1.8. O áudio é disponibilizado no sistema para ser ouvido por qualquer usuário.
 
-A1.9. O caso de uso encerra.
+A1.9. Os usuários seguidores desse artista vão receber uma notificação de que uma nova música foi adicionada. Aqui há a inclusão para o caso de uso <Notificar envolvidos>.
+
+A1.10. O caso de uso encerra.
+
 
 ## Fluxos de Exceção:
 ### E1. Categorias demais.
