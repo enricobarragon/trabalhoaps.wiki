@@ -6,7 +6,7 @@
 Podcasts não necessitam de Documento de Direitos Autorais e de Uso, já músicas necessitam. Além do mais, anúncios são exibidos de formas diferentes dependendo dessa classificação. (Ver RNG006)
 
 ### RNG002
-O artista poderá selecionar de 1 (uma) a 5 (cinco) categorias para cada áudio. Isso pode ser editado depois.
+O artista poderá selecionar de 1 (uma) a 5 (cinco) categorias para cada áudio. Isso pode ser editado depois. 
 
 ### RNG003
 O preenchimento dos campos <Ano de lançamento>, <Compositores>, <Instrumentos utilizados>, <Artistas Participantes> é opcional e pode haver edições posteriormente.
@@ -19,6 +19,9 @@ O Documento de Direitos Autorais e de Uso deve estar de acordo com as leis de Di
 
 ### RNG006
 Os anúncios são executados após a reprodução de dez músicas ou de dois episódios de podcasts. Caso o usuário escute músicas e podcasts de forma alternada o sistema ira executar um anúncio após 60 minutos ou imediatamente após a execução do áudio que estava executando quando essa cota de tempo foi cumprida.
+
+### RNG007
+As categorias são: rock, pop, sertanejo, funk, religioso, etc.
 
 ________________________________________
 ## 2. Mensagens do Sistema
