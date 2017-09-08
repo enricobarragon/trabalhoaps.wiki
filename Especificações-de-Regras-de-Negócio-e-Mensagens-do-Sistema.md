@@ -9,7 +9,7 @@ Podcasts não necessitam de Documento de Direitos Autorais e de Uso, já música
 O artista poderá selecionar de 1 (uma) a 5 (cinco) categorias para cada áudio. Isso pode ser editado depois. 
 
 ### RNG003
-O preenchimento dos campos <Ano de lançamento>, <Compositores>, <Instrumentos utilizados>, <Artistas Participantes> é opcional e pode haver edições posteriormente.
+O preenchimento dos campos "Ano de lançamento", "Compositores", "Instrumentos utilizados", "Artistas Participantes" é opcional e pode haver edições posteriormente.
 
 ### RNG004
 O artista também pode indicar que o áudio não é de nenhum álbum ou série. Isso pode ser editado posteriormente.
