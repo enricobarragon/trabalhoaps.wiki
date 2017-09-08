@@ -11,21 +11,21 @@
 
 ## **Fluxo Principal de Eventos:**
 
-### **P1. O Sistema exibe a tela inicial**(t001)
+P1. O Sistema exibe a tela inicial([A1](https://github.com/enricobarragon/trabalhoaps/wiki/Cd002---Especifica%C3%A7%C3%A3o#a1-ouvir-m%C3%BAsicas-por-%C3%A1lbum), [A3](https://github.com/enricobarragon/trabalhoaps/wiki/Cd002---Especifica%C3%A7%C3%A3o#a3-buscar-m%C3%BAsicas-por-categoria), t001)
 
-P1. O Usuário solicita pesquisar uma música
+P2. O Usuário solicita pesquisar uma música
 
-P2. O sistema apresenta a interface de pesquisa de músicas.
+P3. O sistema apresenta a interface de pesquisa de músicas.
 
-P3. O Usuário pesquisa o título de uma música
+P4. O Usuário pesquisa o título de uma música. ([E1](https://github.com/enricobarragon/trabalhoaps/wiki/Cd002---Especifica%C3%A7%C3%A3o#e1-nenhum-t%C3%ADtulo-encontrado))
 
-P4. O Sistema busca as músicas que possuem os caracteres pesquisados no título
+P5. O Sistema busca as músicas que possuem os caracteres pesquisados no título.
 
-P5. O Sistema apresenta ao Usuário os títulos encontrados (T002)
+P6. O Sistema apresenta ao Usuário os títulos encontrados (T002)
 
-P6. O Usuário seleciona o título desejado
+P7. O Usuário seleciona o título desejado
 
-P7. O Sistema executa o áudio desejado
+P8. O Sistema executa o áudio desejado
 
 
 ## **Fluxos Alternativos:**
@@ -33,13 +33,13 @@ P7. O Sistema executa o áudio desejado
 
 A1.1. Após P1, o Usuário seleciona a opção Ver Álbuns
 
-A1.2. O Sistema apresenta os álbuns que estão cadastrados no sistema. (T003)
+A1.2. O Sistema apresenta os álbuns que estão cadastrados no sistema. ([A2](https://github.com/enricobarragon/trabalhoaps/wiki/Cd002---Especifica%C3%A7%C3%A3o#a2-ouvir-o-%C3%A1lbum-inteiro), T003)
 
 A1.3. O Usuário seleciona um álbum
 
 A1.2. O Sistema exibe a listagem de músicas do álbum (T004)
 
-A1.3. Retorna ao fluxo principal em P6
+A1.3. Retorna ao fluxo principal em P7
 
 
 ### **A2. Ouvir o álbum inteiro**
@@ -57,17 +57,17 @@ A3.2 O sistema apresenta todas as categorias ([RNG007](https://github.com/enrico
 
 A3.3 O Usuário seleciona as categorias que quer usar como filtro
 
-A3.4 O Sistema busca as músicas que se encaixam nas categorias selecionadas.
+A3.4 O Sistema busca as músicas que se encaixam nas categorias selecionadas. ([E1](https://github.com/enricobarragon/trabalhoaps/wiki/Cd002---Especifica%C3%A7%C3%A3o#e1-nenhum-t%C3%ADtulo-encontrado))
 
 A3.5 O sistema apresenta as músicas que se encaixam nas categorias selecionadas
 
-A3.6 Retorna ao fluxo principal em P6
+A3.6 Retorna ao fluxo principal em P7
 
 ## **Fluxos de Exceção:**
 
 ### **E1. Nenhum título encontrado**
 
-E1.1. Em P4 ou A3.4 o sistema não encontra nenhuma música nos moldes da pesquisa.
+E1.1. Em P5 ou A3.4 o sistema não encontra nenhuma música nos moldes da pesquisa.
 
 E1.2. O sistema avisa que não foi encontrado nenhuma música nos moldes da pesquisa [[MSG009](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg009)]
 
