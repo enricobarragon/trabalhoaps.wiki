@@ -15,7 +15,7 @@ P3. O sistema também oferece uma opção de escolha para o áudio ser música o
 
 P4. O artista informa se o áudio trata-se de uma música. ([A1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU001---Especifica%C3%A7%C3%A3o#a1-podcasts)) 
 
-P5. O sistema oferece para escolha uma lista de categorias (diferentes para músicas ou podcasts) e permite que o artista selecione as que sua música se encaixe. ([RNG002](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng002), [RNG007](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng007), (https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg002)) 
+P5. O sistema oferece para escolha uma lista de categorias (diferentes para músicas ou podcasts) e permite que o artista selecione as que sua música se encaixe. ([RNG002](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng002), [RNG007](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng007),[MSG002](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg002)))
 
 P6. O artista seleciona a(s) categoria(s) desejadas. ([E1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU001---Especifica%C3%A7%C3%A3o#e1-categorias-demais))
 
