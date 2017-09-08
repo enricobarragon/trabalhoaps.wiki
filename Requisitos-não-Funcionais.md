@@ -1,21 +1,20 @@
-### Requisitos Não Funcionais
+# Requisitos Não Funcionais
 
 
-**Usabilidade**
+## Usabilidade
 
-O sistema deve ser fácil de usar, com funcionamento e layout semelhante à de outros serviços parecidos com os quais os usuários podem estar mais familiarizados. Os caminhos a serem percorridos pelos usuários devem ser fáceis de entender e autoexplicativos. O sistema deverá ter um sistema de navegação que não exija uma conexão muito forte,entretanto a execução de áudios necessitará de uma conexão estável.
-
-
-**Confiabilidade**
-
-Caso a conexão com a internet esteja instável, o sistema buscará ser o mais “restaurador” o possível, quando a conexão se reestabelecer ele deverá voltar a reproduzir o áudio do mesmo ponto em que parou, caso a instabilidade dure pouco tempo, ou voltar a reproduzir o mesmo áudio no caso de um grande intervalo de tempo de instabilidade. O sistema irá prezar pela segurança dos dados do cliente.
+O sistema deverá seguir os padrões de template e cor definidos pela equipe de design e marketing. Ele deve possuir layout responsivo. O sistema também deve estar disponível em português com versões em espanhol e inglês e com suporte para deficientes visuais.
 
 
-**Performance**
+## Confiabilidade
 
-Em uma conexão estável de 5Mb/s o tempo de carregamento das telas deve ser por volta de 3 segundos. Nessa mesma conexão o áudio não deve levar mais do que 5 segundos para começar a ser reproduzido.
+O sistema deve fazer salvamento automático de alterações feitas por usuários a cada minuto, para casos de instabilidade de conexão. O sistema deve armazenar o áudio que está em execução, para casos de queda de conexão ou erro no sistema. Também deve criptografar os dados considerados sensíveis do usuário/usuário premium (senhas/contas em banco, etc.) para envio para outros departamentos de gerenciamento do sistema. O sistema deve possuir um backup de todas as informações fornecidas pelo usuário e de todos os áudios cadastrados. 
+
+## Performance
+
+O sistema deve funcionar de forma padrão em uma conexão estável de 2mb/s ou mais, sendo o tempo de carregamento de tela de, no máximo, 3 segundos e um áudio deve ser carregado e reproduzido, nas mesmas circunstâncias, em, no máximo, 5 segundos. O sistema deve suportar, ao menos, 500 usuários simultâneos.
 
 
-**Suportabilidade**
+## Suportabilidade
 
-A versão desktop do sistema deve rodar satisfatoriamente nos navegadores Chrome, Mozilla Firefox, Opera em versões desses navegadores lançadas após março de 2016. Em navegadores ou versões diferentes das especificadas o sistema pode apresentar falhas.
+O sistema deverá possuir casos de teste automatizados para, ao menos, 75% de suas funcionalidades, esses casos devem ser executados semanalmente e a cada nova atualização.
