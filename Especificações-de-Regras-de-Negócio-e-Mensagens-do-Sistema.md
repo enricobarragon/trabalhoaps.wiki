@@ -21,25 +21,31 @@ O Documento de Direitos Autorais e de Uso deve estar de acordo com as normas do 
 Os anúncios são executados após a reprodução de dez músicas ou de dois episódios de podcasts. Caso o usuário escute músicas e podcasts de forma alternada o sistema ira executar um anúncio após 60 minutos ou imediatamente após a execução do áudio que estava executando quando essa cota de tempo foi cumprida.
 
 ________________________________________
-2. Mensagens do Sistema
+## 2. Mensagens do Sistema
 
 MSG001:
 “Esse áudio trata-se de:” (Selecione Uma música, Um podcast)
+
 MSG002:
 “Selecione entre uma e cinco das categorias abaixo para seu áudio”
+
 MSG003:
 “Preencha os campos abaixo com informações sobre seus áudios.”
+
 MSG004:
 “Estes são seus álbuns/séries escolha um para seu áudio ou nenhum, caso seja o áudio não faça parte de nenhum álbum/série.”
+
 MSG005:
 “Por favor selecione em seu computador um Documento de Direitos Autorais e de Uso que prove que você pode manter essa música em seu perfil. Após adicionar o arquivo aguarde um tempo para que validemos o documento (Pode levar alguns minutos).”
+
 MSG006:
 “Áudio validado! Seu áudio <nome do áudio> já está disponível para ser ouvido por nossos usuários.”
+
 MSG007:
 “Ops! Você selecionou mais de cinco categorias para esse áudio. Para melhor organização de nosso acervo restringimos o número de categorias a cinco por áudio. Por favor selecione novamente as categorias.”
+
 MSG008:
 “Ops! Esse Documento de Direitos Autorais e de Uso apresentou alguns erros: <lista de erros>. Por favor submeta um novo Documento de Direitos Autorais e de Uso que prove que você pode manter essa música em seu perfil ou encerre o processo de inserção desse áudio. Se desejar mais informações sobre o Documento de Direitos Autorais e de Uso clique aqui <um link para mais informações> ou envie um e-mail para nossa equipe <e-mail do site> e tirar suas dúvidas.
 
-
-**MSG010**:
+**MSG009**:
 “O sistema não identificou no catálogo nenhuma música nos moldes de busca, pesquise novamente, por favor.”
