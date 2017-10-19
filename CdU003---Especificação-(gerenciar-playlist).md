@@ -30,7 +30,7 @@ P10. O sistema libera a playlist na lista de playlists daquele usuário.
 P11. O caso de uso encerra.
 
 ## Fluxos Alternativos:
-### A1 Título do Fluxo
+### A1 Editar playlist
 A1.1. Em P3 o usuário solicita editar a playlist.
                                                            
 A1.2. O sistema oferece a lista com as playlists daquele usuário.
@@ -43,7 +43,7 @@ A1.5. O usuário altera o que deseja.
 
 A1.6. O caso de uso encerra. 
 
-### A2. Título do fluxo.
+### A2. Privacidade pública.
 A2.1. Em P11 o usuário configura a privacidade de sua playlist como pública.
 
 A2.2. O sistema libera a playlist na lista de playlists daquele usuário, na lista de playlists públicas e fornece um link de compartilhamento.
@@ -53,7 +53,7 @@ A2.3. O caso de uso encerra.
 
 ## Fluxos de Exceção:
 
-### E1. Título do fluxo.
+### E1. Música repetida.
 
 E1.1. Em P7 ou P9 o usuário solicita inserir uma música que já está naquela playlist.
 
