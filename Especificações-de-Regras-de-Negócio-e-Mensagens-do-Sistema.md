@@ -23,6 +23,15 @@ Os anúncios são executados após a reprodução de dez músicas ou de dois epi
 ### RNG007
 As categorias são: rock, pop, sertanejo, funk, religioso, etc.
 
+### RNG008
+O nome da playlist não poderá ter mais do que 100 caracteres e a descrição mais do que 256.
+
+### RNG009
+Os atributos que podem ser editados na playlist são sua privacidade (pública ou privada), seu nome, sua ordem e sua descrição.
+
+### RNG010
+Obrigatoriamente uma playlist deverá ter um nome, mas a descrição é opcional.
+
 ________________________________________
 ## 2. Mensagens do Sistema
 
@@ -52,3 +61,12 @@ ________________________________________
 
 ### MSG009:
 “O sistema não identificou no catálogo nenhuma música nos moldes de busca, pesquise novamente, por favor.”
+
+### MSG010:
+“Listamos aqui as músicas que você favoritou. Pode escolher algumas para colocar em sua lista de reprodução.”
+
+### MSG011:
+“Se você quiser pode navegar pelo nosso catálogo de músicas e selecionar algumas para essa playlist.”
+
+### MSG012:
+“Ops! Você já colocou essa música nessa playlist!” <Botão ‘Ok’>
