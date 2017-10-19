@@ -7,23 +7,23 @@
 
 
 ## **Fluxo Principal de Eventos:**
-P1. O usuário solicita gerenciar uma playlist.
+P1. O usuário solicita gerenciar uma playlist. 
 
-P2. O sistema apresenta as opções de criação ou edição da playlist.
+P2. O sistema apresenta as opções de criação ou edição da playlist. [T8](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t008)
 
 P3. O usuário solicita criar uma nova playlist. ([A1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU003---Especifica%C3%A7%C3%A3o-(gerenciar-playlist)#a1-editar-playlist))
 
-P4. O sistema oferece campos para nome e descrição da playlist e opções para privacidade da playlist. ([RNG008](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng008), [RNG010](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng010))
+P4. O sistema oferece campos para nome e descrição da playlist e opções para privacidade da playlist. ([RNG008](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng008), [RNG010](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng010),[T9](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t009))
 			                             
 P5. O usuário insere o nome e a descrição da playlist e a configura como privada.
 							                                        
-P6. O sistema apresenta a lista de músicas favoritas daquele usuário para que ele selecione as desejadas para a playlist. ([MSG010](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg010))			                                                 
+P6. O sistema apresenta a lista de músicas favoritas daquele usuário para que ele selecione as desejadas para a playlist. ([MSG010](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg010),[T9](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t009))			                                                 
 
 P7. O usuário seleciona as músicas desejadas e solicita inseri-las na playlist. ([E1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU003---Especifica%C3%A7%C3%A3o-(gerenciar-playlist)#e1-m%C3%BAsica-repetida))	                            
 
-P8. O sistema oferece a opção de navegar pelo sistema em busca de outras músicas para a playlist. ([MSG011](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg011))	                                                                        
+P8. O sistema oferece a opção de navegar pelo sistema em busca de outras músicas para a playlist. ([MSG011](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg011),[T9](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t009))	                                                                        
 
-P9. O usuário navega pelo sistema e seleciona músicas para sua playlist. ([E1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU003---Especifica%C3%A7%C3%A3o-(gerenciar-playlist)#e1-m%C3%BAsica-repetida))                                                                                                     
+P9. O usuário navega pelo sistema e seleciona músicas para sua playlist. ([E1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU003---Especifica%C3%A7%C3%A3o-(gerenciar-playlist)#e1-m%C3%BAsica-repetida),https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t010)                                                                                                     
 
 P10. O sistema libera a playlist na lista de playlists daquele usuário.                      
 
@@ -37,7 +37,7 @@ A1.2. O sistema oferece a lista com as playlists daquele usuário.
 		                 
 A1.3. O usuário seleciona a playlist que quer editar.
 			                    
-A1.4. O sistema apresenta uma lista de atributos que podem ser editados. ([RNG009](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng009))                                                                                                                   
+A1.4. O sistema apresenta uma lista de atributos que podem ser editados. ([RNG009](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng009),[T12](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t012))                                                                                                                   
 
 A1.5. O usuário altera o que deseja.                                     		                 
 
