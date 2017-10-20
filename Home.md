@@ -20,8 +20,8 @@ Informática 3º ano
 
 ## Especificações de Casos de Uso
 
-[CdU001](https://github.com/enricobarragon/trabalhoaps/wiki/CdU001---Especifica%C3%A7%C3%A3o-(gerenciar-%C3%A1udios))
+[CdU001 (gerenciar áudios)](https://github.com/enricobarragon/trabalhoaps/wiki/CdU001---Especifica%C3%A7%C3%A3o-(gerenciar-%C3%A1udios))
 
-[CdU002](https://github.com/enricobarragon/trabalhoaps/wiki/Cd002---Especifica%C3%A7%C3%A3o-(ouvir-m%C3%BAsica))
+[CdU002(ouvir música)](https://github.com/enricobarragon/trabalhoaps/wiki/Cd002---Especifica%C3%A7%C3%A3o-(ouvir-m%C3%BAsica))
 
 [CdU003 (gerenciar playlist) ](https://github.com/enricobarragon/trabalhoaps/wiki/CdU003---Especifica%C3%A7%C3%A3o-(gerenciar-playlist))
