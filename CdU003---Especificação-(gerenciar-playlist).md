@@ -58,7 +58,7 @@ A2.3. O caso de uso encerra.
 
 E1.1. Em P7 ou P9 o usuário solicita inserir uma música que já está naquela playlist.
 
-E1.2. O sistema exibe uma mensagem informando que aquela música já está na playlist. Na janela da mensagem a um botão ‘OK’. ([MSG012](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg012))
+E1.2. O sistema exibe uma mensagem informando que aquela música já está na playlist. Na janela da mensagem a um botão ‘OK’. ([MSG012](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg012),[T11](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t011))
 
 E1.3. O usuário clica em ‘OK’.								           
 
