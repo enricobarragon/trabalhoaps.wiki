@@ -16,6 +16,8 @@ Informática 3º ano
 
 [Especificações de Regras de Negócio e Mensagens do Sistema](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema)
 
+[Diagramas de Atividade](https://github.com/enricobarragon/trabalhoaps/wiki/Diagramas-de-Atividade)
+
 ## Especificações de Casos de Uso
 
 [CdU001](https://github.com/enricobarragon/trabalhoaps/wiki/CdU001---Especifica%C3%A7%C3%A3o-(gerenciar-%C3%A1udios))
