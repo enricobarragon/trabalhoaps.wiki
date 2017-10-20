@@ -5,81 +5,61 @@
 **Tipo:** Concreto
 
 **Atores:** Primário: Artista
+            Secundário: Sistema de validação de Direitos Autorais
 
 ## **Fluxo Principal de Eventos:**
-P1. O sistema oferece uma tela para inserção de áudio.
+P1. O artista solicita gerenciar áudios.
 
-P2. O artista insere um áudio no sistema.
+P2. O sistema apresenta as opções de listar e adicionar áudios. 
 
-P3. O sistema também oferece uma opção de escolha para o áudio ser música ou podcast. ([RNG001](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng001), [MSG001](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg001))
+P3. O artista solicita inserir um áudio.
 
-P4. O artista informa se o áudio trata-se de uma música. ([A1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU001---Especifica%C3%A7%C3%A3o#a1-podcasts)) 
+P4. O sistema apresenta formulário para adicionar informações e áudio. 
 
-P5. O sistema oferece para escolha uma lista de categorias (diferentes para músicas ou podcasts) e permite que o artista selecione as que sua música se encaixe. ([RNG002](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng002), [RNG007](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng007),[MSG002](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg002)))
+P5. O artista informa os dados solicitados para música.(A1)
 
-P6. O artista seleciona a(s) categoria(s) desejadas. ([E1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU001---Especifica%C3%A7%C3%A3o#e1-categorias-demais))
+P6. O artista solicita vincular a música a um álbum.
 
-P7. O sistema permite que o artista preencha alguns campos com informações sobre aquela música, como ano de lançamento, compositores, instrumentos utilizados, outros artistas que participaram, etc. ([RNG003](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng003), [MSG003](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg003)) 
+P7. O sistema apresenta formulário para busca de álbuns.
 
-P8. O artista preenche essas informações.
+P8. O artista informa um critério.
 
-P9. O sistema oferece ao artista uma lista de álbuns daquele mesmo artista para que a música seja inserida. ([RNG004](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng004), [MSG004](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg004)) 
+P9. O sistema apresenta os álbuns do artista que atendem ao critério.
 
-P10. O artista escolhe um álbum ou decide que a música não está em nenhum álbum.
+P10. O artista solicita vincular o áudio salvo ao álbum selecionado. (A2)
 
-P11. O sistema pede que o artista faça um upload de uma versão digital da Declaração de Direitos Autorais e de Uso do áudio. ([RNG005](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng005), [MSG005](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg005)).
+P11. O sistema analisa o documento e valida o áudio para reprodução. [E1] 
 
-P12. O artista submete o documento.
+P12. O sistema atualiza o álbum com o novo áudio e o disponibiliza ao público.
 
-P13. O sistema analisa o documento e valida o áudio para reprodução. ([MSG006](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg006),[E2](https://github.com/enricobarragon/trabalhoaps/wiki/CdU001---Especifica%C3%A7%C3%A3o#e2-documento-com-problemas))
+P13. O sistema notifica os envolvidos executando o caso de uso Notificar Envolvidos.
 
-P14. O áudio é disponibilizado no sistema para ser ouvido por qualquer usuário.
+P14. O caso de uso encerra.
 
-P15. Os usuários seguidores desse artista vão receber uma notificação de que uma nova música foi adicionada. Aqui há a inclusão para o caso de uso <Notificar envolvidos>.
-
-P16. O caso de uso encerra.
 
 
 ## Fluxos Alternativos:
 ### A1 Podcasts.
-Pré-condição: Em P9 o áudio trata-se de um podcast, portanto não precisa de uma declaração de direitos autorais.
 
-A1.1. Em P4, o artista seleciona que o áudio é um Podcast.
+A1.1. Em P5, o artista insere os dados e diz que o áudio se trata de um podcast.
 
-A1.2. O sistema oferece para escolha uma lista de categorias (diferentes para músicas ou podcasts) e permite que o artista selecione as que seu podcast se encaixe. ([RNG002](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng002), [MSG002](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg002))
+[...]
 
-A1.3. O artista seleciona a(s) categoria(s) desejadas. ([E1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU001---Especifica%C3%A7%C3%A3o#e1-categorias-demais))
 
-A1.4. O sistema permite que o artista preencha alguns campos com informações sobre aquele podcast, como ano de lançamento, outros artistas que participaram, etc. ([RNG003](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng003), [MSG003](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg003))
+### A2 Álbum novo.
 
-A1.5. O artista preenche essas informações.
+A1.1. Em P10, o artista solicita criar um álbum novo.
 
-A1.6. O sistema oferece ao artista uma lista de séries daquele mesmo artista para que o podcast seja inserido. ([RNG004](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng004), [MSG004](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg004))
-
-A1.7. O artista escolhe um álbum ou decide que o podcast não está em nenhuma série.
-
-A1.8. O áudio é disponibilizado no sistema para ser ouvido por qualquer usuário.
-
-A1.9. Os usuários seguidores desse artista vão receber uma notificação de que uma nova música foi adicionada. Aqui há a inclusão para o caso de uso <Notificar envolvidos>.
-
-A1.10. O caso de uso encerra.
-
+[...]
 
 ## Fluxos de Exceção:
-### E1. Categorias demais.
-E1.1. Em P6 o artista seleciona mais de cinco categorias para seu áudio.
 
-E1.2. O sistema exibe uma mensagem de erro. ([MSG007](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg007))
+### E1. Documento e/ou arquivo com problemas.
 
-E1.3. P5 é executado novamente.
+E2.1. Em P11 o sistema analisa o documento e o arquivo de áudio e encontra erros.
 
-### E2. Documento com problemas.
+[...]
 
-E2.1. Em P13 o sistema analisa o documento submetido em P12 e encontra erros.
-
-E2.2. O sistema envia uma mensagem de erro para o artista e informa quais erros encontrou no documento. ([MSG008](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg008))
-
-E2.3. P9 é executado novamente.
 
 
 
