@@ -24,4 +24,4 @@ Informática 3º ano
 
 [CdU002(ouvir música)](https://github.com/enricobarragon/trabalhoaps/wiki/Cd002---Especifica%C3%A7%C3%A3o-(ouvir-m%C3%BAsica))
 
-[CdU003 (gerenciar playlist) ](https://github.com/enricobarragon/trabalhoaps/wiki/CdU003---Especifica%C3%A7%C3%A3o-(gerenciar-playlist))
+[CdU003 (gerenciar playlist) ](https://github.com/enricobarragon/trabalhoaps/wiki/CdU003---Especifica%C3%A7%C3%A3o-(gerenciar-playlist)) Obs.:Caso de uso do trabalho do 3° trimestre
