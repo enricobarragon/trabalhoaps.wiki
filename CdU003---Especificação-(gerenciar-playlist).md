@@ -18,7 +18,7 @@ P4. O sistema oferece campos para nome e descrição da playlist e opções para
 			                             
 P5. O usuário insere o nome e a descrição da playlist e a configura como privada.
 							                                        
-P6. O sistema apresenta a lista de músicas favoritas daquele usuário para que ele selecione as desejadas para a playlist. ([MSG010](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg010),[T9](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t009))			                                                 
+P6. O sistema apresenta a lista de músicas favoritas daquele usuário para que ele selecione as desejadas para a playlist. ([RNG012](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng012), [MSG010](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg010),[T9](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t009))			                                                 
 
 P7. O usuário seleciona as músicas desejadas e solicita inseri-las na playlist. ([E1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU003---Especifica%C3%A7%C3%A3o-(gerenciar-playlist)#e1-m%C3%BAsica-repetida))	                            
 
