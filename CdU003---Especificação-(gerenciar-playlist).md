@@ -36,7 +36,7 @@ A1.1. Em P3 o usuário solicita editar a playlist.
                                                            
 A1.2. O sistema oferece a lista com as playlists daquele usuário.
 		                 
-A1.3. O usuário seleciona a playlist que quer editar.
+A1.3. O usuário seleciona a playlist que quer editar. ([RNG015](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng015))
 			                    
 A1.4. O sistema apresenta uma lista de atributos que podem ser editados. ([RNG009](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng009), [T12](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t012))                                                                                                                   
 
