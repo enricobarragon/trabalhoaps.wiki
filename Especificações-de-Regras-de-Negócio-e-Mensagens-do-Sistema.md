@@ -44,6 +44,9 @@ Para a edição de playlist o usuário deve clicar na imagem da da mesma e para 
 ### RNG014
 O Usuário faz a pesquisa de música por nome.
 
+### RNG015
+O Usuário pode editar as suas playlists clicando sobre elas, ele pode buscá-las por nome também.
+
 ________________________________________
 ## 2. Mensagens do Sistema
 
