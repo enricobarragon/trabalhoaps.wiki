@@ -41,6 +41,9 @@ O Sistema apresenta em um pequeno espaço da tela as músicas que o Usuário fav
 ### RNG013
 Para a edição de playlist o usuário deve clicar na imagem da da mesma e para a criação deve-se clicar no botão "criar playlist".
 
+### RNG014
+O Usuário faz a pesquisa de música por nome.
+
 ________________________________________
 ## 2. Mensagens do Sistema
 
