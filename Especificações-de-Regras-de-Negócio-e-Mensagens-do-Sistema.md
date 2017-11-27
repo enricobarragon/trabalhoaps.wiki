@@ -21,7 +21,7 @@ O Documento de Direitos Autorais e de Uso deve estar de acordo com as leis de Di
 Os anúncios são executados após a reprodução de dez músicas ou de dois episódios de podcasts. Caso o usuário escute músicas e podcasts de forma alternada o sistema ira executar um anúncio após 60 minutos ou imediatamente após a execução do áudio que estava executando quando essa cota de tempo foi cumprida.
 
 ### RNG007
-As categorias são: rock, pop, sertanejo, funk, religioso, etc.
+As categorias são: rock, pop, sertanejo, funk, gospel, blues, games, hip hop, eletrônica, rap, MPB, indie, metal.
 
 ### RNG008
 O nome da playlist não poderá ter mais do que 100 caracteres e a descrição mais do que 256.
@@ -33,7 +33,10 @@ Os atributos que podem ser editados na playlist são sua privacidade, seu nome, 
 Obrigatoriamente uma playlist deverá ter um nome, mas a descrição é opcional.
 
 ### RNG011
-As opções de privacidade são: Pública ou privada.
+As opções de privacidade são: pública ou privada.
+
+### RNG012
+O Sistema apresenta em um pequeno espaço da tela as músicas que o Usuário favoritou.
 
 ________________________________________
 ## 2. Mensagens do Sistema
