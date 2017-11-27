@@ -22,7 +22,7 @@ P6. O sistema apresenta a lista de músicas favoritas daquele usuário para que 
 
 P7. O usuário seleciona as músicas desejadas e solicita inseri-las na playlist. ([E1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU003---Especifica%C3%A7%C3%A3o-(gerenciar-playlist)#e1-m%C3%BAsica-repetida))	                            
 
-P8. O sistema oferece a opção de navegar pelo sistema em busca de outras músicas para a playlist. ([MSG011](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg011), [T9](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t009))	                                                                        
+P8. O sistema oferece a opção de navegar pelo sistema em busca de outras músicas para a playlist. ([RNG014](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng014), [MSG011](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#msg011), [T9](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t009))	                                                                        
 
 P9. O usuário navega pelo sistema e seleciona músicas para sua playlist. ([E1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU003---Especifica%C3%A7%C3%A3o-(gerenciar-playlist)#e1-m%C3%BAsica-repetida), [T10](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t010))                                                                                                     
 
