@@ -10,7 +10,7 @@
 P1. O usuário solicita gerenciar uma playlist. 
 
 P2. O sistema apresenta as opções de criação ou edição da playlist. 
-([T8](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t008))
+([RNG013](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng013), [T8](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t008))
 
 P3. O usuário solicita criar uma nova playlist. ([A1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU003---Especifica%C3%A7%C3%A3o-(gerenciar-playlist)#a1-editar-playlist))
 
