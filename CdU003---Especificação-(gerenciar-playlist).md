@@ -14,7 +14,7 @@ P2. O sistema apresenta as opções de criação ou edição da playlist.
 
 P3. O usuário solicita criar uma nova playlist. ([A1](https://github.com/enricobarragon/trabalhoaps/wiki/CdU003---Especifica%C3%A7%C3%A3o-(gerenciar-playlist)#a1-editar-playlist))
 
-P4. O sistema oferece campos para nome e descrição da playlist e opções para privacidade da playlist. ([RNG008](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng008), [RNG010](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng010),[T9](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t009))
+P4. O sistema oferece campos para nome e descrição da playlist e opções para privacidade da playlist. ([RNG008](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng008), [RNG010](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng010), [T9](https://github.com/enricobarragon/trabalhoaps/wiki/Prot%C3%B3tipos#t009), [RNG011](https://github.com/enricobarragon/trabalhoaps/wiki/Especifica%C3%A7%C3%B5es-de-Regras-de-Neg%C3%B3cio-e-Mensagens-do-Sistema#rng011))
 			                             
 P5. O usuário insere o nome e a descrição da playlist e a configura como privada.
 							                                        
