@@ -38,6 +38,9 @@ As opções de privacidade são: pública ou privada.
 ### RNG012
 O Sistema apresenta em um pequeno espaço da tela as músicas que o Usuário favoritou.
 
+### RNG013
+Para a edição de playlist o usuário deve clicar na imagem da da mesma e para a criação deve-se clicar no botão "criar playlist".
+
 ________________________________________
 ## 2. Mensagens do Sistema
 
