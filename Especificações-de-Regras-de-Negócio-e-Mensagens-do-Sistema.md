@@ -47,6 +47,9 @@ O Usuário faz a pesquisa de música por nome.
 ### RNG015
 O Usuário pode editar as suas playlists clicando sobre elas, ele pode buscá-las por nome também.
 
+### RNG016
+O Sistema diferencia uma música com base no seu nome, álbum em que está localizada e nome do Artista.
+
 ________________________________________
 ## 2. Mensagens do Sistema
 
