@@ -27,10 +27,13 @@ As categorias são: rock, pop, sertanejo, funk, religioso, etc.
 O nome da playlist não poderá ter mais do que 100 caracteres e a descrição mais do que 256.
 
 ### RNG009
-Os atributos que podem ser editados na playlist são sua privacidade (pública ou privada), seu nome, sua ordem e sua descrição.
+Os atributos que podem ser editados na playlist são sua privacidade, seu nome, sua ordem e sua descrição.
 
 ### RNG010
 Obrigatoriamente uma playlist deverá ter um nome, mas a descrição é opcional.
+
+### RNG011
+As opções de privacidade são: Pública ou privada.
 
 ________________________________________
 ## 2. Mensagens do Sistema
